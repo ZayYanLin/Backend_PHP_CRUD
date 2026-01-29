@@ -1,0 +1,16 @@
+body {
+    padding: 50px;
+}
+
+.tal {
+    border: 2px solid black;
+}
+
+.column {
+    position: relative;
+}
+.right {
+    right: 20px;
+    position: absolute;
+}
+
